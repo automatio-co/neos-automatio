@@ -27,7 +27,7 @@ Automatio:
     apiKey: '%env:MY_AUTOMATIO_KEY%'
 ```
 
-The module is under Management. Tested in a browser with Neos 9 on PHP 8.4 and Neos 8.3 on PHP 8.1.
+The module is under Management. Tested in a browser with Neos 9 on PHP 8.4, Neos 8.4 on PHP 8.2 and Neos 8.3 on PHP 8.1.
 
 ## Who may use it
 
