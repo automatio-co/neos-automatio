@@ -33,13 +33,13 @@ jobs:
           W=$GITHUB_WORKSPACE
           sudo systemctl start mysql
           mysql -uroot -proot -e "CREATE DATABASE neos CHARACTER SET utf8mb4"
-          composer create-project --no-install --no-interaction neos/neos-base-distribution /tmp/neos "${{ matrix.neos }}"
+          composer create-project --no-install --no-scripts --no-interaction neos/neos-base-distribution /tmp/neos "${{ matrix.neos }}"
           cd /tmp/neos
           # A library of Neos itself has an open advisory. This Neos lives for the test only.
           composer config audit.block-insecure false
           composer config repositories.plugin "{\"type\":\"path\",\"url\":\"$W\",\"options\":{\"symlink\":false,\"versions\":{\"automatio/neos-automatio\":\"1.0.0\"}}}"
           composer require --no-interaction --no-progress --update-no-dev automatio/neos-automatio:1.0.0
-          cp $W/test/Settings.yaml Configuration/Settings.yaml
+          mkdir -p Configuration && cp $W/test/Settings.yaml Configuration/Settings.yaml
           ./flow doctrine:migrate --quiet
           for p in admin:Administrator editor:Editor writer:RestrictedEditor; do ./flow user:create --roles ${p#*:} ${p%:*} Test-password-1 ${p%:*} Example; done
           node $W/automatio-php/testing/fake-api.mjs 8099 &
