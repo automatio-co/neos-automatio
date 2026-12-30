@@ -1,0 +1,30 @@
+privilegeTargets:
+  'Neos\Neos\Security\Authorization\Privilege\ModulePrivilege':
+    'Automatio.Neos:Module':
+      label: 'Open the research module'
+      matcher: 'management/automatioResearch'
+  'Neos\Flow\Security\Authorization\Privilege\Method\MethodPrivilege':
+    'Automatio.Neos:Desk':
+      label: 'Use the research module, which spends credits'
+      matcher: 'method(Automatio\Neos\Controller\DeskController->deskAction())'
+
+roles:
+  'Automatio.Neos:Researcher':
+    label: 'Research with Automatio'
+    description: 'May use the research module. Each question spends credits of your Automatio account.'
+    privileges:
+      -
+        privilegeTarget: 'Automatio.Neos:Module'
+        permission: GRANT
+      -
+        privilegeTarget: 'Automatio.Neos:Desk'
+        permission: GRANT
+  # Administrators inherit it from the editors.
+  'Neos.Neos:Editor':
+    privileges:
+      -
+        privilegeTarget: 'Automatio.Neos:Module'
+        permission: GRANT
+      -
+        privilegeTarget: 'Automatio.Neos:Desk'
+        permission: GRANT

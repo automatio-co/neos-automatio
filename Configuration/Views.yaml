@@ -1,0 +1,7 @@
+-
+  requestFilter: 'isPackage("Automatio.Neos") && isController("Research")'
+  options:
+    layoutRootPaths:
+      'Neos.Neos': 'resource://Neos.Neos/Private/Layouts'
+    partialRootPaths:
+      'Neos.Neos': 'resource://Neos.Neos/Private/Partials'

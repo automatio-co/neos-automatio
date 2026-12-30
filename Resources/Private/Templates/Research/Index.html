@@ -1,0 +1,15 @@
+{namespace neos=Neos\Neos\ViewHelpers}
+<f:layout name="BackendSubModule" />
+
+<f:section name="content">
+	<p>{neos:backend.translate(id: 'intro', source: 'Main', package: 'Automatio.Neos')}</p>
+	<f:if condition="{hasKey}">
+		<f:then>
+			<div class="automatio-research" data-automatio-desk="" data-insert="1" data-url="{url}" data-fields="{fields}" data-labels="{labels}"></div>
+			<p>{neos:backend.translate(id: 'sent', source: 'Main', package: 'Automatio.Neos')}</p>
+		</f:then>
+		<f:else>
+			<p>{neos:backend.translate(id: 'noKey', source: 'Main', package: 'Automatio.Neos')}</p>
+		</f:else>
+	</f:if>
+</f:section>

@@ -1,0 +1,37 @@
+Automatio:
+  Neos:
+    # An API key of your Automatio account. It never reaches the browser.
+    apiKey: '%env:AUTOMATIO_API_KEY%'
+
+Neos:
+  Neos:
+    modules:
+      management:
+        submodules:
+          automatioResearch:
+            label: 'Automatio.Neos:Main:module.label'
+            description: 'Automatio.Neos:Main:module.description'
+            controller: 'Automatio\Neos\Controller\ResearchController'
+            icon: 'fas fa-search'
+            mainStylesheet: 'Lite'
+            additionalResources:
+              styleSheets:
+                'Automatio.Neos:Desk': 'resource://Automatio.Neos/Public/Styles/desk.css'
+                'Automatio.Neos:Research': 'resource://Automatio.Neos/Public/Styles/research.css'
+              javaScripts:
+                'Automatio.Neos:Desk': 'resource://Automatio.Neos/Public/JavaScript/desk.js'
+                'Automatio.Neos:Research': 'resource://Automatio.Neos/Public/JavaScript/research.js'
+  Flow:
+    mvc:
+      routes:
+        'Automatio.Neos':
+          position: 'before Neos.Neos'
+    security:
+      authentication:
+        providers:
+          'Neos.Neos:Backend':
+            requestPatterns:
+              'Automatio.Neos:Controllers':
+                pattern: ControllerObjectName
+                patternOptions:
+                  controllerObjectNamePattern: 'Automatio\Neos\Controller\.*'

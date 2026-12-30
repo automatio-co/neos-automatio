@@ -1,0 +1,19 @@
+/* The look of the Neos backend. Its own rules use the id of the page, so these do too. */
+#neos-application .automatio-research, .automatio-research { margin: 1.5rem 0; max-width: 860px; }
+.neos .automatio-research .automatio-desk__kind,
+.neos .automatio-research .automatio-desk__button { padding: 0 16px; height: 40px; border: 0; border-radius: 0; background: #323232; color: #fff; }
+.neos .automatio-research .automatio-desk__kind:hover,
+.neos .automatio-research .automatio-desk__button:hover { background: #3f3f3f; color: #fff; }
+.neos .automatio-research .automatio-desk__kind[aria-pressed="true"] { background: #3f3f3f; box-shadow: inset 0 -3px 0 #00adee; }
+.neos .automatio-research .automatio-desk__button--main,
+.neos .automatio-research .automatio-desk__button--main:hover { background: #007fb0; color: #fff; }
+.neos .automatio-research textarea.automatio-desk__text { display: block; width: 100% !important; max-width: none; height: auto; min-height: 7rem; margin: 0 0 10px; padding: 10px 14px; border: 0; border-radius: 0; background: #3f3f3f; color: #fff; }
+.neos .automatio-research .automatio-desk__state--error { color: #ff8a7a; }
+.neos .automatio-research .automatio-desk__answer:not(:empty) { border: 0; border-radius: 0; background: #323232; color: #fff; }
+.neos .automatio-research .automatio-desk__answer :is(h1, h2, h3, h4, p, li, td, th) { color: #fff; }
+.neos .automatio-research .automatio-desk__answer :is(th, td) { border-color: #5b5b5b; }
+.neos .automatio-research .automatio-desk__answer a { color: #4cc8f5 !important; text-decoration: underline; }
+.neos .automatio-research .automatio-desk__answer ul { padding-left: 1.6em; list-style: disc outside !important; }
+.neos .automatio-research .automatio-desk__answer ol { padding-left: 1.6em; list-style: decimal outside !important; }
+.neos .automatio-research .automatio-desk__answer li { display: list-item; list-style: inherit; }
+.neos .automatio-research .automatio-desk__note { color: #adadad; }

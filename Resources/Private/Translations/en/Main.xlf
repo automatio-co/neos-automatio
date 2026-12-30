@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file original="" product-name="Automatio.Neos" source-language="en" datatype="plaintext">
+    <body>
+      <trans-unit id="module.label" xml:space="preserve">
+        <source>Research</source>
+      </trans-unit>
+      <trans-unit id="module.description" xml:space="preserve">
+        <source>Ask the Automatio agent to research a question, draft or check a text, or read a page</source>
+      </trans-unit>
+      <trans-unit id="intro" xml:space="preserve">
+        <source>The Automatio agent searches the web, opens public pages, and answers with its sources.</source>
+      </trans-unit>
+      <trans-unit id="sent" xml:space="preserve">
+        <source>Only the text in this form goes to automatio.ai, nothing else from your site.</source>
+      </trans-unit>
+      <trans-unit id="noKey" xml:space="preserve">
+        <source>No Automatio API key is set. Set the environment variable AUTOMATIO_API_KEY or the setting Automatio.Neos.apiKey.</source>
+      </trans-unit>
+      <trans-unit id="research" xml:space="preserve">
+        <source>Research a question</source>
+      </trans-unit>
+      <trans-unit id="draft" xml:space="preserve">
+        <source>Write a draft</source>
+      </trans-unit>
+      <trans-unit id="check" xml:space="preserve">
+        <source>Check a text</source>
+      </trans-unit>
+      <trans-unit id="read" xml:space="preserve">
+        <source>Read a page</source>
+      </trans-unit>
+      <trans-unit id="researchHint" xml:space="preserve">
+        <source>What do you want to know? Name everything the agent needs, it does not see your site.</source>
+      </trans-unit>
+      <trans-unit id="draftHint" xml:space="preserve">
+        <source>What should the text be about, and for whom?</source>
+      </trans-unit>
+      <trans-unit id="checkHint" xml:space="preserve">
+        <source>Paste the text whose statements should be checked.</source>
+      </trans-unit>
+      <trans-unit id="start" xml:space="preserve">
+        <source>Start</source>
+      </trans-unit>
+      <trans-unit id="working" xml:space="preserve">
+        <source>The agent is working. This can take a few minutes. You can leave this page and come back.</source>
+      </trans-unit>
+      <trans-unit id="starting" xml:space="preserve">
+        <source>Starting</source>
+      </trans-unit>
+      <trans-unit id="reading" xml:space="preserve">
+        <source>Reading the page</source>
+      </trans-unit>
+      <trans-unit id="lost" xml:space="preserve">
+        <source>The connection was lost. The task keeps running.</source>
+      </trans-unit>
+      <trans-unit id="again" xml:space="preserve">
+        <source>Try again</source>
+      </trans-unit>
+      <trans-unit id="copy" xml:space="preserve">
+        <source>Copy as Markdown</source>
+      </trans-unit>
+      <trans-unit id="copied" xml:space="preserve">
+        <source>Copied</source>
+      </trans-unit>
+      <trans-unit id="insert" xml:space="preserve">
+        <source>Copy with formatting</source>
+      </trans-unit>
+      <trans-unit id="fresh" xml:space="preserve">
+        <source>New question</source>
+      </trans-unit>
+      <trans-unit id="credits" xml:space="preserve">
+        <source>credits spent</source>
+      </trans-unit>
+      <trans-unit id="note" xml:space="preserve">
+        <source>An AI wrote this. Check the sources before you publish it.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

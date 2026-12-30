@@ -1,0 +1,9 @@
+-
+  name: 'Automatio research panel'
+  uriPattern: 'neos/automatio-research/desk'
+  defaults:
+    '@package': 'Automatio.Neos'
+    '@controller': 'Desk'
+    '@action': 'desk'
+    '@format': 'json'
+  httpMethods: ['POST']
